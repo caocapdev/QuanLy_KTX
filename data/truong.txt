@@ -1,0 +1,6 @@
+HCMUS|ĐH Khoa học Tự nhiên
+HCMUT|ĐH Bách khoa
+UIT|ĐH Công nghệ Thông tin
+UEL|ĐH Kinh tế - Luật
+USSH|ĐH Khoa học Xã hội & Nhân văn
+IU|ĐH Quốc tế

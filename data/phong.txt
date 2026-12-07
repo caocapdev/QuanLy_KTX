@@ -1,0 +1,6 @@
+C5-402|C5|4|P4_ML|Nam|3|Hoạt động
+C5-505|C5|5|P6_THUONG|Nam|5|Hoạt động
+D4-301|D4|3|P4_ML|Nữ|4|Hoạt động
+D4-608|D4|6|P8_THUONG|Nữ|6|Hoạt động
+E1-1002|E1|10|P4_THUONG|Nam|0|Đang sửa chữa
+BA1-204|BA1|2|P2_ML|Nam|2|Hoạt động

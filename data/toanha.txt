@@ -1,0 +1,5 @@
+C5|Cụm C|12|Nam|Nguyễn Văn Hùng|0908123456
+D4|Cụm D|12|Nữ|Trần Thị Mai|0912345678
+E1|Cụm E|16|Cả hai|Lê Minh Tuấn|0987654321
+BA1|Cụm BA|12|Nam|Phạm Quốc Bảo|0909112233
+C6|Cụm C|12|Nữ|Hoàng Thị Lan|0933445566

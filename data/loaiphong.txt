@@ -1,0 +1,5 @@
+P4_ML|Phòng 4 giường có máy lạnh|4|1|950000
+P6_THUONG|Phòng 6 giường thường|6|0|350000
+P8_THUONG|Phòng 8 giường thường|8|0|240000
+P4_THUONG|Phòng 4 giường thường|4|0|450000
+P2_ML|Phòng 2 giường dịch vụ máy lạnh|2|1|1650000

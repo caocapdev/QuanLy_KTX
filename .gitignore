@@ -1,0 +1,24 @@
+# Build outputs
+build/
+cmake-build-*/
+out/
+*.exe
+*.dll
+*.o
+*.obj
+
+# IDE / CMake / Qt Creator
+.vscode/
+.idea/
+.vs/
+*.pro.user
+*.user
+CMakeUserPresets.json
+
+# Logs
+*.log
+aqtinstall.log
+ktx_project_overview.md
+
+# Project notes
+ktx_project_overview.md
